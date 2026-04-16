@@ -1,0 +1,18 @@
+# Ambientes Virtuais Python
+.venv/
+venv/
+__pycache__/
+
+# Variáveis de Ambiente e Segurança
+.env
+*.pem
+*.key
+
+# Arquivos de Dados Locais (Não subimos dados pro Git)
+data/
+*.csv
+*.json
+*.parquet
+
+# Logs
+*.log
